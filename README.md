@@ -379,7 +379,7 @@ Mons](https://rr2025.sciencesconf.org/)
 ([slides](https://dirk.eddelbuettel.com/papers/recontres_r_r2u_may2025.pdf)) gives some background,
 context and scope.
 
-[![r2u plenary talk](https://img.youtube.com/vi/IxMx7v0BJGw/0.jpg)](https://www.youtube.com/watch?v=IxMx7v0BJGw)
+[![r2u plenary talk](https://img.youtube.com/vi/IxMx7v0BJGw/maxresdefault.jpg)](https://www.youtube.com/watch?v=IxMx7v0BJGw)
 
 ### Frequently Asked Questions
 
