@@ -102,8 +102,8 @@ So we now cover
   [scoring](https://bioconductor.org/packages/stats/bioc/bioc_pkg_scores.tab) BioConductor packages
   (also covering _e.g._ all BioConductor packages in the Debian and Ubuntu distributions)
 
-This currently results in 25705, 30906, 34921, 32712 binary packages from CRAN in "focal", "jammy",
-"noble", and "resolute", respectively. It also contains 431, 540, 642, and 629 BioConductor
+This currently results in 25705, 30908, 34924, 32715 binary packages from CRAN in "focal", "jammy",
+"noble", and "resolute", respectively. It also contains 431, 541, 642, and 629 BioConductor
 packages, respectively, from their 3.23 (resolute, noble, jammy) and 3.21 (focal) releases. (See
 this
 [FAQ](https://eddelbuettel.github.io/r2u/vignettes/FAQ/#why-does-it-have-more-packages-than-cran)
