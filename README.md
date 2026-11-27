@@ -19,9 +19,9 @@
 - **Fast and well-connected mirror** at
   [r2u.stat.illinois.edu](https://r2u.stat.illinois.edu) on the [Internet2](https://internet2.edu/) 
 
-- **Complete coverage** with (using 24.04 for both amd64 and arm64) about 31485 CRAN
-  packages (and 633 from BioConductor) using **current versions**: We support R 4.6.0, and
-  BioConductor 3.23 (on resolute, noble and jammy; focal is in archived mode and remains at 3.21);
+- **Complete coverage** with (using 26.04 for both amd64 and arm64) about 32712 CRAN
+  packages (and 629 from BioConductor) using **current versions**: We support R 4.6.0, and
+  BioConductor 3.24 (on resolute, noble and jammy; focal is in archived mode and remains at 3.21);
   for 24.04 (aka 'noble') and 26.04 (aka 'resolute') BioConductor is available for both amd64 and
   arm64.
 
@@ -77,7 +77,7 @@ right now (due to a lack of resources and time). P3M/PPM/RSPM now appears to als
 could be added at some later point.
 
 Current versions are built under R 4.6.0 and are usable under the current R 4.6.0. BioConductor
-release 3.23 packages are provided when required by CRAN packages for resolute, noble and jammy;
+release 3.24 packages are provided when required by CRAN packages for resolute, noble and jammy;
 focal is at 3.21.  Binaries were initially R 4.4.x based and are now built under R 4.6.0. Some older
 packages released when we used R 4.2.x or 4.3.x may have been built with R 4.2.x or R 4.3.x, they
 will still work the same with R 4.4.x as R is generally forward-compatible. There are exceptions
@@ -102,8 +102,8 @@ So we now cover
   [scoring](https://bioconductor.org/packages/stats/bioc/bioc_pkg_scores.tab) BioConductor packages
   (also covering _e.g._ all BioConductor packages in the Debian and Ubuntu distributions)
 
-This currently results in 25706, 28543, 31936, 29590 binary packages from CRAN in "focal", "jammy",
-"noble", and "resolute", respectively. It also contains 431, 534, 633, and 620 BioConductor
+This currently results in 25705, 30906, 34921, 32712 binary packages from CRAN in "focal", "jammy",
+"noble", and "resolute", respectively. It also contains 431, 540, 642, and 629 BioConductor
 packages, respectively, from their 3.23 (resolute, noble, jammy) and 3.21 (focal) releases. (See
 this
 [FAQ](https://eddelbuettel.github.io/r2u/vignettes/FAQ/#why-does-it-have-more-packages-than-cran)

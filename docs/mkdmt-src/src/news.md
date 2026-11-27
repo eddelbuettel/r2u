@@ -1,5 +1,10 @@
-<div class="container">
-<div role="main">
+<h3 id="version-0.0.11-2026-11-26">Version 0.0.11 (2026-11-26)</h3>
+<ul>
+<li><p>Switch to BioConductor 3.24 and rebuild all r-bioc-*
+packages</p></li>
+<li><p>Earlier unnumbered versions had BioConductor 3.23 (May 2026) and
+3.22 (Nov 2025)</p></li>
+</ul>
 <h3 id="version-0.0.10-2025-05-01">Version 0.0.10 (2025-05-01)</h3>
 <ul>
 <li><p>Switch to BioConductor 3.21 and rebuild all r-bioc-*
@@ -47,5 +52,3 @@ packages</p></li>
 <ul>
 <li><p>Initial release for Ubuntu 20.04</p></li>
 </ul>
-</div>
-</div>
