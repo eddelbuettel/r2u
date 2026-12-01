@@ -365,12 +365,12 @@ The vignette has more details.
 
 ### Usage Statistics
 
-Usage is vibrant.  As of summer 2026, over 5,000,000 packages are deliverd per month, with a total of
-now over one hundred million packages shipped. September 2026 also had the most recent and
+Usage is vibrant.  As of summer 2026, around 5,000,000 packages are deliverd per month, with a total of
+now over one hundred fifteen million packages shipped. September 2026 also had the most recent and
 dramatic peak of eleven million in just one month.  The following chart gives a summary of
 cumulative and average weekly downloads (the latter one on a log scale).
 
-![](https://eddelbuettel.github.io/images/2026-11-01/r2u_aggregated_and_weekly_2026-11-01.png)
+![](https://eddelbuettel.github.io/images/2026-12-01/r2u_aggregated_and_weekly_2026-12-01.png)
 
 ### Support
 
